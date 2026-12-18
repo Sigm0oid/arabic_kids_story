@@ -1,0 +1,121 @@
+{
+  "title": "أَيْدِي عُمَرَ النَّظِيفَةُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar at a small sink at the creche showing his two soapy bubbly hands to the viewer with a proud grin, Spidey the dinosaur plush on the shelf beside him. Calm top third.",
+  "moral": "النَّظَافَةُ مِنَ الإِيمَانِ.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "لَعِبَ عُمَرُ وَرُومِيُو فِي حَدِيقَةِ الرَّوْضَةِ بِالتُّرَابِ وَالطِّينِ.",
+      "scene": "Omar and Romeo digging in a garden mud patch with small spades, mud on their hands and knees, Spidey sitting on a rock, sunny.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "رَنَّ الجَرَسُ. وَقْتُ الغَدَاءِ! رَكَضَ عُمَرُ إِلَى الطَّاوِلَةِ.",
+      "scene": "Omar running towards the lunch table inside, muddy hands outstretched, plates of food on the table.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "قَالَتِ المُعَلِّمَةُ لُورَا: انْتَظِرْ يَا عُمَرُ! انْظُرْ إِلَى يَدَيْكَ.",
+      "scene": "Laura gently stopping Omar with a smile and pointing at his muddy hands; Omar looking at his palms, surprised.",
+      "characters": [
+        "omar",
+        "laura"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "نَظَرَ عُمَرُ. يَدَاهُ بُنِّيَّتَانِ! قَالَ: أُووه!",
+      "scene": "Close-up: Omar's two muddy brown hands held up in front of his surprised face.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "قَالَتْ لُورَا: المَاءُ وَالصَّابُونُ يَطْرُدَانِ الجَرَاثِيمَ الصَّغِيرَةَ.",
+      "scene": "Laura at the small sink turning the tap on, Omar on a step stool watching the water, Romeo waiting behind.",
+      "characters": [
+        "omar",
+        "laura",
+        "romeo"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "فَرَكَ عُمَرُ يَدَيْهِ: فُقَاعَاتٌ! فُقَاعَاتٌ فِي كُلِّ مَكَانٍ!",
+      "scene": "Omar rubbing his soapy hands, lots of bubbles floating around, laughing, Romeo blowing a bubble.",
+      "characters": [
+        "omar",
+        "romeo"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "غَسَلَ عُمَرُ بَيْنَ الأَصَابِعِ وَتَحْتَ الأَظَافِرِ. وَاحِدٌ، اثْنَانِ، ثَلَاثَةٌ... عَشَرَةٌ!",
+      "scene": "Close-up of Omar's hands under running water, counting on his fingers, Laura's hands helping.",
+      "characters": [
+        "omar",
+        "laura"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "جَفَّفَ عُمَرُ يَدَيْهِ. نَظِيفَتَانِ وَلَامِعَتَانِ!",
+      "scene": "Omar drying his hands with a small towel, showing clean hands proudly, Spidey on the shelf.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "جَلَسَ عُمَرُ وَرُومِيُو وَأَكَلَا بِأَيْدٍ نَظِيفَةٍ. مممم، لَذِيذٌ!",
+      "scene": "Omar and Romeo at the lunch table eating happily with clean hands, Laura serving, Spidey on a chair.",
+      "characters": [
+        "omar",
+        "romeo",
+        "laura",
+        "spidey"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: يَدَايَ نَظِيفَتَانِ! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar waving two clean hands at the viewer with a big smile, bright classroom behind.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «الطُّهُورُ شَطْرُ الإِيمَانِ»",
+    "source": "رَوَاهُ مُسْلِمٌ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "laura",
+      "romeo"
+    ],
+    "theme": "cleanliness",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

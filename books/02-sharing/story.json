@@ -1,0 +1,120 @@
+{
+  "title": "عُمَرُ يُشَارِكُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar and Phibi sitting on a rug at the creche, both laughing, building one big colourful block tower together, Spidey the dinosaur plush between them. Calm top third.",
+  "moral": "المُشَارَكَةُ تَجْعَلُ اللَّعِبَ أَجْمَلَ.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "فِي الرَّوْضَةِ، وَجَدَ عُمَرُ صُنْدُوقَ المُكَعَّبَاتِ الكَبِيرَ.",
+      "scene": "Omar kneeling by a big wooden box full of colourful blocks, eyes shining, Spidey under his arm, sunny classroom.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "أَخَذَ عُمَرُ كُلَّ المُكَعَّبَاتِ وَقَالَ: هَذِهِ لِي!",
+      "scene": "Omar hugging a huge pile of blocks with both arms, a determined pout, blocks spilling around him.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "جَاءَتْ فِيبِي وَقَالَتْ: هَلْ أَلْعَبُ مَعَكَ؟ قَالَ عُمَرُ: لَا!",
+      "scene": "Phibi standing shyly with her hands behind her back asking, Omar turning away from her covering the blocks.",
+      "characters": [
+        "omar",
+        "phibi"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "جَلَسَتْ فِيبِي وَحْدَهَا فِي الزَّاوِيَةِ. كَانَتْ حَزِينَةً.",
+      "scene": "Phibi sitting alone in a corner on a small cushion, hugging her knees, a sad face, soft light from the window.",
+      "characters": [
+        "phibi"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "نَظَرَ عُمَرُ إِلَى فِيبِي، ثُمَّ نَظَرَ إِلَى سْبَايْدِي. شَعَرَ بِشَيْءٍ فِي قَلْبِهِ.",
+      "scene": "Close-up: Omar looking over at Phibi with a thoughtful face, holding Spidey close, blocks around him forgotten.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "قَالَتِ المُعَلِّمَةُ سَارَة: اللَّعِبُ مَعًا أَجْمَلُ بِكَثِيرٍ يَا عُمَرُ.",
+      "scene": "Sarah kneeling beside Omar, smiling warmly, gesturing softly towards Phibi, Omar listening.",
+      "characters": [
+        "omar",
+        "sarah"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "حَمَلَ عُمَرُ المُكَعَّبَاتِ الحَمْرَاءَ وَقَالَ: فِيبِي، هَذِهِ لَكِ!",
+      "scene": "Omar walking towards Phibi offering an armful of red blocks with a shy smile; Phibi's face lighting up.",
+      "characters": [
+        "omar",
+        "phibi"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "بَنَى عُمَرُ وَفِيبِي بُرْجًا عَالِيًا، عَالِيًا جِدًّا!",
+      "scene": "Omar and Phibi stacking blocks together on a very tall tower, both stretching up, Spidey sitting at the base, wide shot.",
+      "characters": [
+        "omar",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "ضَحِكَا مَعًا. البُرْجُ أَجْمَلُ بِكَثِيرٍ مَعَ صَدِيقَةٍ!",
+      "scene": "Omar and Phibi laughing with hands in the air next to the finished colourful tower, blocks everywhere, joyful.",
+      "characters": [
+        "omar",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: غَدًا نَلْعَبُ مَعًا مَرَّةً أُخْرَى! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar and Phibi waving goodbye to each other at the creche door at pickup time, Omar holding Spidey, warm afternoon light.",
+      "characters": [
+        "omar",
+        "phibi",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ اللهُ تَعَالَى: ﴿وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ﴾",
+    "source": "سُورَةُ الحَشْرِ، الآيَةُ 9"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "sarah",
+      "phibi"
+    ],
+    "theme": "sharing",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

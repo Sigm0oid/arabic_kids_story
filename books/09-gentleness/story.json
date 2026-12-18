@@ -1,0 +1,115 @@
+{
+  "title": "عُمَرُ وَالأَرْنَبُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar sitting cross-legged in the creche garden with a soft white rabbit calmly on his lap, stroking it gently with one finger, Spidey the dinosaur plush beside him. Calm top third.",
+  "moral": "الرِّفْقُ يَجْعَلُ الجَمِيعَ سُعَدَاءَ.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "فِي الرَّوْضَةِ أَرْنَبٌ أَبْيَضُ صَغِيرٌ اسْمُهُ قُطْنَة.",
+      "scene": "A small white rabbit with pink ears in a cosy hutch in the creche garden, carrots and hay, sunny.",
+      "characters": []
+    },
+    {
+      "n": 2,
+      "text": "رَكَضَ عُمَرُ إِلَيْهِ وَصَرَخَ: أَرْنَبٌ! وَمَدَّ يَدَيْهِ بِسُرْعَةٍ.",
+      "scene": "Omar rushing towards the rabbit with arms stretched out, loud excited face, Spidey flying under his arm.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "خَافَ الأَرْنَبُ وَاخْتَبَأَ فِي الزَّاوِيَةِ. كَانَ يَرْتَجِفُ.",
+      "scene": "The rabbit huddled trembling in a corner of the hutch, Omar's surprised face looking in.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "قَالَتِ المُعَلِّمَةُ يُوهَانَا: الأَرْنَبُ صَغِيرٌ وَيَخَافُ. نَقْتَرِبُ بِرِفْقٍ.",
+      "scene": "Johanna crouching next to Omar by the hutch, finger on her lips, speaking softly.",
+      "characters": [
+        "omar",
+        "johanna"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "جَلَسَ عُمَرُ عَلَى العُشْبِ بِهُدُوءٍ. لَمْ يَتَحَرَّكْ. حَتَّى سْبَايْدِي جَلَسَ بِهُدُوءٍ.",
+      "scene": "Omar sitting very still on the grass with Spidey placed next to him, the rabbit peeking out of the hutch.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "خَرَجَ الأَرْنَبُ خُطْوَةً... خُطْوَةً... وَشَمَّ يَدَ عُمَرَ.",
+      "scene": "The rabbit hopping slowly towards Omar's open hand resting on the grass, Omar holding his breath with wide eyes.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "مَسَحَ عُمَرُ عَلَى ظَهْرِهِ بِإِصْبَعٍ وَاحِدٍ. نَاعِمٌ... نَاعِمٌ جِدًّا!",
+      "scene": "Close-up: Omar stroking the rabbit's back gently with one finger, the rabbit relaxed, soft smile.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "جَاءَ رُومِيُو وَجَلَسَ بِهُدُوءٍ أَيْضًا. لَمَسَ الأَرْنَبَ بِرِفْقٍ.",
+      "scene": "Romeo sitting next to Omar, both gently petting the calm rabbit, Johanna watching happily.",
+      "characters": [
+        "omar",
+        "romeo",
+        "johanna"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "أَكَلَ الأَرْنَبُ جَزَرَةً مِنْ يَدِ عُمَرَ. كَرْمَش كَرْمَش!",
+      "scene": "The rabbit munching a carrot held by Omar, Omar giggling, Romeo laughing.",
+      "characters": [
+        "omar",
+        "romeo"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: بِرِفْقٍ، صَارَ الأَرْنَبُ صَدِيقِي! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar with the rabbit on his lap, Spidey beside him, Romeo and Johanna around, sunny garden, everyone smiling.",
+      "characters": [
+        "omar",
+        "romeo",
+        "johanna",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «إِنَّ اللهَ رَفِيقٌ يُحِبُّ الرِّفْقَ»",
+    "source": "رَوَاهُ مُسْلِمٌ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "johanna",
+      "romeo"
+    ],
+    "theme": "gentleness",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

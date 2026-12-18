@@ -1,0 +1,68 @@
+{
+  "characters": {
+    "omar": {
+      "name_en": "Omar",
+      "name_ar": "عُمَر",
+      "role": "kid",
+      "gender": "boy",
+      "age": 3,
+      "description_en": "Curious 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks. Wears a red t-shirt, blue shorts and white sneakers.",
+      "photo": "characters/omar.jpg"
+    },
+    "mama": {
+      "name_en": "Mama",
+      "name_ar": "مَامَا",
+      "role": "mother",
+      "description_en": "Warm, smiling mum, soft lilac hijab, long beige cardigan.",
+      "photo": "characters/mama.jpg"
+    },
+    "baba": {
+      "name_en": "Baba",
+      "name_ar": "بَابَا",
+      "role": "father",
+      "description_en": "Tall dad, short dark hair, trimmed beard, round glasses, light-blue casual shirt.",
+      "photo": "characters/baba.jpg"
+    },
+    "spidey": {
+      "name_en": "Spidey the dinosaur",
+      "name_ar": "سْبَايْدِي",
+      "role": "favourite plush toy (a Spider-Man T-rex dinosaur)",
+      "description_en": "A soft plush T-rex dinosaur toy in a Spider-Man costume: red body covered in black spider-web lines, blue belly, blue stripe on the back and a blue tail, a small black spider on the chest, big round green eyes with white rims, two tiny white teeth, short red arms. Always under Omar's arm. It never talks or moves; it is a comfort toy.",
+      "photo": "characters/spidey.jpg"
+    },
+    "laura": {
+      "name_en": "Laura",
+      "name_ar": "لُورَا",
+      "role": "creche teacher",
+      "description_en": "Kind young teacher, long straight light-brown hair, black rectangular glasses, purple t-shirt, warm smile."
+    },
+    "sarah": {
+      "name_en": "Sarah",
+      "name_ar": "سَارَة",
+      "role": "creche teacher",
+      "description_en": "Cheerful teacher, shoulder-length wavy blonde hair, bright smile, black sweater."
+    },
+    "johanna": {
+      "name_en": "Johanna",
+      "name_ar": "يُوهَانَا",
+      "role": "creche teacher",
+      "description_en": "Gentle teacher, long wavy red hair, grey top, soft smile."
+    },
+    "romeo": {
+      "name_en": "Romeo",
+      "name_ar": "رُومِيُو",
+      "role": "friend at the creche",
+      "gender": "boy",
+      "age": 3,
+      "description_en": "3-year-old boy, fair skin, short straight brown hair, freckles, green t-shirt, grey trousers."
+    },
+    "phibi": {
+      "name_en": "Phibi",
+      "name_ar": "فِيبِي",
+      "role": "friend at the creche",
+      "gender": "girl",
+      "age": 3,
+      "description_en": "3-year-old girl, dark skin, two curly puff pigtails with yellow bows, yellow dress with white dots, pink shoes."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "title": "بِسْمِ اللهِ، هَيَّا نَأْكُلُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar at a small lunch table at the creche holding a spoon in his right hand with a big smile, a colourful plate of rice and vegetables in front of him, Spidey the dinosaur plush on the chair beside him. Calm top third.",
+  "moral": "بِسْمِ اللهِ، بِيَمِينِي، مِمَّا يَلِينِي.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "رَنَّ جَرَسُ الغَدَاءِ. قَالَ عُمَرُ: أَنَا جَائِعٌ جِدًّا!",
+      "scene": "Omar running to the lunch table holding his tummy with a hungry face, Spidey under his arm, Phibi already seated.",
+      "characters": [
+        "omar",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "عَلَى الطَّاوِلَةِ أَرُزٌّ وَدَجَاجٌ وَجَزَرٌ. مممم!",
+      "scene": "Close-up of a colourful lunch plate: rice, chicken, carrot sticks and peas, small cups of water, Omar's eager eyes behind.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "مَدَّ عُمَرُ يَدَيْهِ الاثْنَتَيْنِ وَأَخَذَ مِنْ صَحْنِ فِيبِي! تَنَاثَرَ الأَرُزُّ.",
+      "scene": "Omar grabbing food with both hands across the table from Phibi's plate, rice flying, Phibi surprised.",
+      "characters": [
+        "omar",
+        "phibi"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "قَالَتِ المُعَلِّمَةُ لُورَا: مَهْلًا يَا عُمَرُ! لِلْأَكْلِ ثَلَاثُ خُطُوَاتٍ صَغِيرَةٍ.",
+      "scene": "Laura sitting at the small table holding up three fingers, smiling, Omar listening with rice on his cheek.",
+      "characters": [
+        "omar",
+        "laura"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "أَوَّلًا: نَقُولُ بِسْمِ اللهِ.",
+      "scene": "Omar with hands together, eyes closed, saying bismillah before his plate, Laura nodding, Phibi copying.",
+      "characters": [
+        "omar",
+        "laura",
+        "phibi"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "ثَانِيًا: نَأْكُلُ بِاليَدِ اليُمْنَى. هَذِهِ يَدِي اليُمْنَى!",
+      "scene": "Close-up: Omar holding a spoon in his right hand and lifting it proudly, left hand on the table.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "ثَالِثًا: نَأْكُلُ مِمَّا أَمَامَنَا. صَحْنِي أَنَا!",
+      "scene": "Omar eating neatly from his own plate directly in front of him, Phibi eating from hers, both smiling.",
+      "characters": [
+        "omar",
+        "phibi"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "أَكَلَ عُمَرُ بِهُدُوءٍ. مممم، الأَرُزُّ لَذِيذٌ! وَالجَزَرُ كَرْمَش كَرْمَش!",
+      "scene": "Omar happily crunching a carrot stick, clean face, Spidey on the chair beside, cosy lunch room.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "انْتَهَى عُمَرُ وَقَالَ: الحَمْدُ لِلّٰهِ! صَحْنِي نَظِيفٌ!",
+      "scene": "Omar showing his empty clean plate proudly to Laura, Laura clapping, Phibi giving a thumbs up.",
+      "characters": [
+        "omar",
+        "laura",
+        "phibi"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَتْ لُورَا: بِسْمِ اللهِ، بِاليَمِينِ، مِمَّا يَلِينِي. أَحْسَنْتَ يَا عُمَرُ!",
+      "scene": "Omar hugging Spidey after lunch with a satisfied smile, Laura beside him, afternoon light through the window.",
+      "characters": [
+        "omar",
+        "laura",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «يَا غُلَامُ، سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ»",
+    "source": "مُتَّفَقٌ عَلَيْهِ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "laura",
+      "phibi"
+    ],
+    "theme": "eating",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

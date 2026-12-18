@@ -1,0 +1,28 @@
+Illustrate a 2-4 year old children's picture book (book 07). Generate 11 images and name them EXACTLY b07_cover, b07_page01, b07_page02 ... b07_page10 (jpg or png, wherever generate_image saves them).
+
+REFERENCE IMAGE (use it for EVERY image so faces, hair, clothes and the toy stay identical): /usr/local/google/home/hamzarhibi/.gemini/jetski/brain/b90085dd-34b5-4cb8-ace4-f7f39269cf51/scratch/arabic_kids_story/characters/cast_sheet_watercolor.jpg
+
+STYLE (identical for every image): Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes, modern European picture-book look.
+
+HARD RULES: All images SQUARE (1:1), full-frame scenes filling the whole canvas edge to edge (no borders, no vignettes, no circles, no split panels). Absolutely no text, letters, numbers, speech bubbles, watermarks or signatures. Keep the bottom quarter of every image simple and uncluttered (soft floor/grass/sky wash only) because Arabic text will be printed over it. Friendly, safe, warm; nothing scary.
+
+CHARACTERS in this book (must match the reference sheet exactly):
+- Omar: 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.
+- Spidey: a soft plush T-rex dinosaur toy in a Spider-Man costume (red body with thin black spider-web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth). A toy; it never moves on its own.
+- Johanna (teacher): long wavy red hair, grey top, dark trousers, soft smile.
+- Phibi (friend): 3-year-old girl, dark skin, two curly puff pigtails with yellow bows, yellow dress with white dots, pink shoes.
+
+IMAGES (style + rules + this scene):
+b07_cover: Omar and Phibi hugging in the creche classroom, both smiling, a colourful block castle beside them, Spidey the dinosaur plush at their feet. Calm top third. Leave the top third fairly calm (sky/wall) for a title.
+b07_page01: Omar admiring a big colourful block castle on the rug, proud smile, Spidey sitting on a block like a guard.
+b07_page02: Phibi running across the rug, her foot hitting the castle, blocks flying, Omar's mouth open in shock.
+b07_page03: Omar standing over the scattered blocks, red angry face, fists clenched, Phibi startled.
+b07_page04: Close-up: Omar with crossed arms and an angry frown, small cartoon steam puffs above his head, Spidey on the floor.
+b07_page05: Phibi standing with hands clasped, tears on her cheeks, saying sorry, Omar looking at her.
+b07_page06: Johanna kneeling between Omar and Phibi, a hand on each child's shoulder, speaking gently.
+b07_page07: Omar breathing deeply, his face softening, looking at sad Phibi, Spidey in his hands.
+b07_page08: Omar offering Phibi a block with a small smile, Phibi wiping her tears and smiling back.
+b07_page09: Omar and Phibi building a bigger castle together, Spidey standing on top like a guard, both laughing.
+b07_page10: Omar and Phibi hugging next to the new castle, Johanna smiling in the background, warm light.
+
+If an image contains text, a border, or a character clearly different from the sheet, regenerate that one once. Reply with the list of saved file paths (one per line) and anything you could not make.

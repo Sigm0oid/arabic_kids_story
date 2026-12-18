@@ -1,0 +1,28 @@
+Illustrate a 2-4 year old children's picture book (book 03). Generate 11 images and name them EXACTLY b03_cover, b03_page01, b03_page02 ... b03_page10 (jpg or png, wherever generate_image saves them).
+
+REFERENCE IMAGE (use it for EVERY image so faces, hair, clothes and the toy stay identical): /usr/local/google/home/hamzarhibi/.gemini/jetski/brain/b90085dd-34b5-4cb8-ace4-f7f39269cf51/scratch/arabic_kids_story/characters/cast_sheet_watercolor.jpg
+
+STYLE (identical for every image): Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes, modern European picture-book look.
+
+HARD RULES: All images SQUARE (1:1), full-frame scenes filling the whole canvas edge to edge (no borders, no vignettes, no circles, no split panels). Absolutely no text, letters, numbers, speech bubbles, watermarks or signatures. Keep the bottom quarter of every image simple and uncluttered (soft floor/grass/sky wash only) because Arabic text will be printed over it. Friendly, safe, warm; nothing scary.
+
+CHARACTERS in this book (must match the reference sheet exactly):
+- Omar: 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.
+- Spidey: a soft plush T-rex dinosaur toy in a Spider-Man costume (red body with thin black spider-web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth). A toy; it never moves on its own.
+- Johanna (teacher): long wavy red hair, grey top, dark trousers, soft smile.
+- Romeo (friend): 3-year-old boy, fair skin, short straight brown hair, freckles, green t-shirt, grey trousers.
+
+IMAGES (style + rules + this scene):
+b03_cover: Omar and Romeo side by side at the creche, arms around each other's shoulders, both grinning, Spidey the dinosaur plush held between them. Calm top third. Leave the top third fairly calm (sky/wall) for a title.
+b03_page01: Romeo standing at the classroom door holding Johanna's hand, looking down shyly, children looking at him curiously.
+b03_page02: Romeo alone by the door hugging a small backpack, big worried eyes, the busy classroom behind.
+b03_page03: Omar sitting on the rug with Spidey, looking over at Romeo with a kind curious face.
+b03_page04: Johanna kneeling next to Omar whispering kindly with a smile, pointing gently towards Romeo.
+b03_page05: Omar walking towards Romeo with a huge warm smile, Spidey under his arm, Romeo peeking up.
+b03_page06: Close-up: Omar holding out Spidey the dinosaur towards Romeo like an introduction, Romeo's first tiny smile.
+b03_page07: Romeo's face in close-up breaking into a big happy smile, freckles, eyes shining.
+b03_page08: Omar and Romeo lying on the floor pushing toy cars along a play-mat road, Spidey riding on a truck, laughing.
+b03_page09: Omar and Romeo sitting side by side at a small lunch table sharing fruit, Johanna pouring water, cosy.
+b03_page10: Omar and Romeo waving goodbye at the creche gate at pickup time, Omar holding Spidey, golden afternoon light.
+
+If an image contains text, a border, or a character clearly different from the sheet, regenerate that one once. Reply with the list of saved file paths (one per line) and anything you could not make.

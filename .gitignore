@@ -1,0 +1,13 @@
+# Personal config and the real cast (copy the .example files instead)
+config.json
+family.json
+
+# Family photos never go in the repo. Drawn sheets do.
+characters/*.jpg
+characters/*.png
+!characters/cast_sheet_*.jpg
+
+# Local junk
+__pycache__/
+.venv/
+.DS_Store

@@ -1,0 +1,28 @@
+Illustrate a 2-4 year old children's picture book (book 09). Generate 11 images and name them EXACTLY b09_cover, b09_page01, b09_page02 ... b09_page10 (jpg or png, wherever generate_image saves them).
+
+REFERENCE IMAGE (use it for EVERY image so faces, hair, clothes and the toy stay identical): /usr/local/google/home/hamzarhibi/.gemini/jetski/brain/b90085dd-34b5-4cb8-ace4-f7f39269cf51/scratch/arabic_kids_story/characters/cast_sheet_watercolor.jpg
+
+STYLE (identical for every image): Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes, modern European picture-book look.
+
+HARD RULES: All images SQUARE (1:1), full-frame scenes filling the whole canvas edge to edge (no borders, no vignettes, no circles, no split panels). Absolutely no text, letters, numbers, speech bubbles, watermarks or signatures. Keep the bottom quarter of every image simple and uncluttered (soft floor/grass/sky wash only) because Arabic text will be printed over it. Friendly, safe, warm; nothing scary.
+
+CHARACTERS in this book (must match the reference sheet exactly):
+- Omar: 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.
+- Spidey: a soft plush T-rex dinosaur toy in a Spider-Man costume (red body with thin black spider-web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth). A toy; it never moves on its own.
+- Johanna (teacher): long wavy red hair, grey top, dark trousers, soft smile.
+- Romeo (friend): 3-year-old boy, fair skin, short straight brown hair, freckles, green t-shirt, grey trousers.
+
+IMAGES (style + rules + this scene):
+b09_cover: Omar sitting cross-legged in the creche garden with a soft white rabbit calmly on his lap, stroking it gently with one finger, Spidey the dinosaur plush beside him. Calm top third. Leave the top third fairly calm (sky/wall) for a title.
+b09_page01: A small white rabbit with pink ears in a cosy hutch in the creche garden, carrots and hay, sunny.
+b09_page02: Omar rushing towards the rabbit with arms stretched out, loud excited face, Spidey flying under his arm.
+b09_page03: The rabbit huddled trembling in a corner of the hutch, Omar's surprised face looking in.
+b09_page04: Johanna crouching next to Omar by the hutch, finger on her lips, speaking softly.
+b09_page05: Omar sitting very still on the grass with Spidey placed next to him, the rabbit peeking out of the hutch.
+b09_page06: The rabbit hopping slowly towards Omar's open hand resting on the grass, Omar holding his breath with wide eyes.
+b09_page07: Close-up: Omar stroking the rabbit's back gently with one finger, the rabbit relaxed, soft smile.
+b09_page08: Romeo sitting next to Omar, both gently petting the calm rabbit, Johanna watching happily.
+b09_page09: The rabbit munching a carrot held by Omar, Omar giggling, Romeo laughing.
+b09_page10: Omar with the rabbit on his lap, Spidey beside him, Romeo and Johanna around, sunny garden, everyone smiling.
+
+If an image contains text, a border, or a character clearly different from the sheet, regenerate that one once. Reply with the list of saved file paths (one per line) and anything you could not make.

@@ -1,0 +1,121 @@
+{
+  "title": "ابْتِسَامَةُ عُمَرَ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar and Romeo side by side at the creche, arms around each other's shoulders, both grinning, Spidey the dinosaur plush held between them. Calm top third.",
+  "moral": "الابْتِسَامَةُ تَصْنَعُ صَدِيقًا.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "اليَوْمَ وَلَدٌ جَدِيدٌ فِي الرَّوْضَةِ. اسْمُهُ رُومِيُو.",
+      "scene": "Romeo standing at the classroom door holding Johanna's hand, looking down shyly, children looking at him curiously.",
+      "characters": [
+        "romeo",
+        "johanna"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "وَقَفَ رُومِيُو قُرْبَ البَابِ. لَمْ يَتَكَلَّمْ. لَمْ يَلْعَبْ.",
+      "scene": "Romeo alone by the door hugging a small backpack, big worried eyes, the busy classroom behind.",
+      "characters": [
+        "romeo"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "نَظَرَ عُمَرُ إِلَى رُومِيُو. كَانَ رُومِيُو يَبْدُو خَائِفًا.",
+      "scene": "Omar sitting on the rug with Spidey, looking over at Romeo with a kind curious face.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "قَالَتِ المُعَلِّمَةُ يُوهَانَا: الابْتِسَامَةُ هَدِيَّةٌ صَغِيرَةٌ تَجْعَلُ القَلْبَ سَعِيدًا.",
+      "scene": "Johanna kneeling next to Omar whispering kindly with a smile, pointing gently towards Romeo.",
+      "characters": [
+        "omar",
+        "johanna"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "مَشَى عُمَرُ إِلَى رُومِيُو وَابْتَسَمَ ابْتِسَامَةً كَبِيرَةً.",
+      "scene": "Omar walking towards Romeo with a huge warm smile, Spidey under his arm, Romeo peeking up.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "قَالَ عُمَرُ: مَرْحَبًا! أَنَا عُمَرُ، وَهَذَا سْبَايْدِي.",
+      "scene": "Close-up: Omar holding out Spidey the dinosaur towards Romeo like an introduction, Romeo's first tiny smile.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "ابْتَسَمَ رُومِيُو. ابْتِسَامَةٌ صَغِيرَةٌ... ثُمَّ كَبِيرَةٌ!",
+      "scene": "Romeo's face in close-up breaking into a big happy smile, freckles, eyes shining.",
+      "characters": [
+        "romeo"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "لَعِبَ عُمَرُ وَرُومِيُو بِالسَّيَّارَاتِ. بِرّْم بِرّْم!",
+      "scene": "Omar and Romeo lying on the floor pushing toy cars along a play-mat road, Spidey riding on a truck, laughing.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "فِي وَقْتِ الغَدَاءِ، جَلَسَا مَعًا. صَارَا صَدِيقَيْنِ.",
+      "scene": "Omar and Romeo sitting side by side at a small lunch table sharing fruit, Johanna pouring water, cosy.",
+      "characters": [
+        "omar",
+        "romeo",
+        "johanna"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: ابْتِسَامَةٌ وَاحِدَةٌ... وَصَدِيقٌ جَدِيدٌ! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar and Romeo waving goodbye at the creche gate at pickup time, Omar holding Spidey, golden afternoon light.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ»",
+    "source": "رَوَاهُ التِّرْمِذِيُّ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "johanna",
+      "romeo"
+    ],
+    "theme": "friendship",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

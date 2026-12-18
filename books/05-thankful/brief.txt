@@ -1,0 +1,29 @@
+Illustrate a 2-4 year old children's picture book (book 05). Generate 11 images and name them EXACTLY b05_cover, b05_page01, b05_page02 ... b05_page10 (jpg or png, wherever generate_image saves them).
+
+REFERENCE IMAGE (use it for EVERY image so faces, hair, clothes and the toy stay identical): /usr/local/google/home/hamzarhibi/.gemini/jetski/brain/b90085dd-34b5-4cb8-ace4-f7f39269cf51/scratch/arabic_kids_story/characters/cast_sheet_watercolor.jpg
+
+STYLE (identical for every image): Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes, modern European picture-book look.
+
+HARD RULES: All images SQUARE (1:1), full-frame scenes filling the whole canvas edge to edge (no borders, no vignettes, no circles, no split panels). Absolutely no text, letters, numbers, speech bubbles, watermarks or signatures. Keep the bottom quarter of every image simple and uncluttered (soft floor/grass/sky wash only) because Arabic text will be printed over it. Friendly, safe, warm; nothing scary.
+
+CHARACTERS in this book (must match the reference sheet exactly):
+- Omar: 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.
+- Spidey: a soft plush T-rex dinosaur toy in a Spider-Man costume (red body with thin black spider-web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth). A toy; it never moves on its own.
+- Mama: warm smiling mother, soft lilac hijab, long beige cardigan, cream trousers.
+- Baba: tall father, short dark hair, trimmed beard, round glasses, light-blue casual shirt, beige trousers.
+- Sarah (teacher): shoulder-length wavy blonde hair, bright smile, black sweater, jeans.
+
+IMAGES (style + rules + this scene):
+b05_cover: Omar in a yellow raincoat jumping in a puddle outside the creche, big laugh, Spidey the dinosaur plush under his arm, rain drops and a rainbow. Calm top third. Leave the top third fairly calm (sky/wall) for a title.
+b05_page01: Omar at the window at home in pyjamas, grumpy face, rain on the glass, Spidey beside him.
+b05_page02: Mama kneeling to put a yellow raincoat on Omar, smiling, Baba holding an umbrella at the door.
+b05_page03: Omar in yellow raincoat and boots jumping in a puddle, water splashing, Mama and Baba laughing under the umbrella.
+b05_page04: Sarah handing Omar a steaming cup of warm milk at a small table, Omar's hands around it, cosy classroom, rain outside the window.
+b05_page05: Omar and several children playing with blocks on the rug, Spidey next to him, happy faces.
+b05_page06: Omar and kids pressed against the classroom window pointing at a big rainbow over the garden, Sarah behind them.
+b05_page07: Close-up: Omar counting on his fingers with a big smile, Spidey under his arm, rainbow light on his face.
+b05_page08: Omar hugging Mama and Baba together in a warm group hug at home, Spidey squished in the middle.
+b05_page09: Omar sitting in bed with small hands raised in dua, eyes closed and smiling, Spidey beside the pillow, soft night lamp.
+b05_page10: Omar asleep peacefully hugging Spidey, moonlight through the window, a tiny rainbow drawing pinned on the wall.
+
+If an image contains text, a border, or a character clearly different from the sheet, regenerate that one once. Reply with the list of saved file paths (one per line) and anything you could not make.

@@ -1,0 +1,126 @@
+{
+  "title": "عُمَرُ يَنْتَظِرُ دَوْرَهُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar at the top of a bright red slide in the creche garden, arms up with joy, Spidey the dinosaur plush on his lap, sunny day. Calm top third.",
+  "moral": "الِانْتِظَارُ صَعْبٌ، لَكِنَّ دَوْرِي يَأْتِي.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "فِي حَدِيقَةِ الرَّوْضَةِ زَحْلُوقَةٌ حَمْرَاءُ كَبِيرَةٌ.",
+      "scene": "Wide shot of the creche garden with a big red slide, green grass, flowers, kids playing, sunny morning.",
+      "characters": []
+    },
+    {
+      "n": 2,
+      "text": "رَكَضَ عُمَرُ إِلَيْهَا... لَكِنْ، كَانَ هُنَاكَ صَفٌّ طَوِيلٌ!",
+      "scene": "Omar arriving at the slide and stopping, surprised, in front of a line of children waiting: Romeo and Phibi among them.",
+      "characters": [
+        "omar",
+        "romeo",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "قَالَ عُمَرُ: أُرِيدُ الآنَ! الآنَ! وَدَفَعَ قَلِيلًا.",
+      "scene": "Omar frowning with clenched fists, trying to squeeze past Romeo in the line, Romeo looking upset.",
+      "characters": [
+        "omar",
+        "romeo",
+        "spidey"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "قَالَتِ المُعَلِّمَةُ لُورَا: كُلُّ وَاحِدٍ لَهُ دَوْرٌ يَا عُمَرُ. انْتَظِرْ قَلِيلًا.",
+      "scene": "Laura kneeling next to Omar at the bottom of the slide, talking gently, hand on his shoulder.",
+      "characters": [
+        "omar",
+        "laura",
+        "spidey"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "جَلَسَ عُمَرُ مَعَ سْبَايْدِي وَأَخَذَ نَفَسًا عَمِيقًا. وَاحِدٌ... اثْنَانِ... ثَلَاثَةٌ.",
+      "scene": "Omar sitting on the grass hugging Spidey, eyes closed, taking a deep breath, calm, the slide in the background.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "نَزَلَتْ فِيبِي. وِيييي! ثُمَّ نَزَلَ رُومِيُو. وِيييي!",
+      "scene": "Phibi sliding down the red slide with arms up, Romeo waiting at the top, Omar watching and starting to smile.",
+      "characters": [
+        "omar",
+        "romeo",
+        "phibi"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "عَدَّ عُمَرُ الأَطْفَالَ: وَاحِدٌ، اثْنَانِ... اقْتَرَبَ دَوْرُهُ!",
+      "scene": "Omar standing in the line now, counting on his fingers, excited but patient, Spidey under his arm.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "قَالَتْ لُورَا: دَوْرُكَ يَا عُمَرُ! صَعِدَ عُمَرُ بِسُرْعَةٍ.",
+      "scene": "Omar climbing the ladder of the slide with a huge grin, Laura cheering beside it.",
+      "characters": [
+        "omar",
+        "laura",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "وِيييييي! نَزَلَ عُمَرُ وَسْبَايْدِي مَعًا. كَانَ الأَمْرُ يَسْتَحِقُّ الِانْتِظَارَ!",
+      "scene": "Omar whooshing down the slide with Spidey on his lap, hair flying, pure joy, friends clapping below.",
+      "characters": [
+        "omar",
+        "romeo",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: الِانْتِظَارُ صَعْبٌ... لَكِنَّ دَوْرِي جَاءَ! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar at the bottom of the slide hugging Spidey, laughing, Romeo and Phibi beside him, sunny garden.",
+      "characters": [
+        "omar",
+        "romeo",
+        "phibi",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ اللهُ تَعَالَى: ﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾",
+    "source": "سُورَةُ البَقَرَةِ، الآيَةُ 153"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "laura",
+      "romeo",
+      "phibi"
+    ],
+    "theme": "patience",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+Illustrate a 2-4 year old children's picture book (book 01). Generate 11 images and name them EXACTLY b01_cover, b01_page01, b01_page02 ... b01_page10 (jpg or png, wherever generate_image saves them).
+
+REFERENCE IMAGE (use it for EVERY image so faces, hair, clothes and the toy stay identical): /usr/local/google/home/hamzarhibi/.gemini/jetski/brain/b90085dd-34b5-4cb8-ace4-f7f39269cf51/scratch/arabic_kids_story/characters/cast_sheet_watercolor.jpg
+
+STYLE (identical for every image): Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes, modern European picture-book look.
+
+HARD RULES: All images SQUARE (1:1), full-frame scenes filling the whole canvas edge to edge (no borders, no vignettes, no circles, no split panels). Absolutely no text, letters, numbers, speech bubbles, watermarks or signatures. Keep the bottom quarter of every image simple and uncluttered (soft floor/grass/sky wash only) because Arabic text will be printed over it. Friendly, safe, warm; nothing scary.
+
+CHARACTERS in this book (must match the reference sheet exactly):
+- Omar: 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.
+- Spidey: a soft plush T-rex dinosaur toy in a Spider-Man costume (red body with thin black spider-web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth). A toy; it never moves on its own.
+- Mama: warm smiling mother, soft lilac hijab, long beige cardigan, cream trousers.
+- Baba: tall father, short dark hair, trimmed beard, round glasses, light-blue casual shirt, beige trousers.
+- Laura (teacher): long straight light-brown hair, black rectangular glasses, purple t-shirt, dark trousers.
+
+IMAGES (style + rules + this scene):
+b01_cover: Omar standing proudly at the creche door in the morning sun, holding Spidey the dinosaur plush up high, big honest smile, colourful paint pots visible inside behind him. Calm top third. Leave the top third fairly calm (sky/wall) for a title.
+b01_page01: Wide shot: Omar walking between Mama and Baba holding their hands, Spidey the dinosaur plush under his arm, the creche building with a colourful door ahead, morning light.
+b01_page02: Laura in the bright classroom holding up a big box of coloured paint pots, children sitting on a rug, Omar in front with wide excited eyes, Spidey on his lap.
+b01_page03: Omar running happily past a small table, his elbow knocking the paint box; the box tips in mid-air, paint pots flying, dynamic medium shot.
+b01_page04: Close-up: Omar frozen, looking left and right with worried eyes, colourful paint puddles on the floor around his feet, other kids busy in the background.
+b01_page05: Omar sitting very still on a small chair hugging Spidey, cheeks a little red, the paint box visibly tucked under a tablecloth-covered table next to him.
+b01_page06: Laura kneeling by the paint puddles asking kindly, Omar pointing at the Spidey dinosaur plush on his lap and looking away, medium shot.
+b01_page07: Omar sitting alone in the play corner, toys untouched, shoulders down, sad face, a soft grey cloud above his head, other kids playing happily far behind.
+b01_page08: Close-up: Omar standing in front of Laura, looking up bravely with teary eyes, holding Spidey against his chest; Laura bending towards him gently.
+b01_page09: Laura and Omar wiping the colourful paint off the floor together with sponges, both smiling, Spidey propped on the table watching, warm light.
+b01_page10: Evening at home: Omar on the sofa between Mama and Baba telling the story with his hands, both parents hugging him proudly, Spidey on his knees, cosy lamp light.
+
+If an image contains text, a border, or a character clearly different from the sheet, regenerate that one once. Reply with the list of saved file paths (one per line) and anything you could not make.

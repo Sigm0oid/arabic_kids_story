@@ -1,0 +1,124 @@
+{
+  "title": "عُمَرُ المُسَاعِدُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "cover_scene": "Omar carrying a small basket of toys with a proud smile at the creche, Spidey the dinosaur plush peeking out of the basket, friends behind him. Calm top third.",
+  "moral": "حَتَّى الصَّغِيرُ يَسْتَطِيعُ المُسَاعَدَةَ.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "قَالَتِ المُعَلِّمَةُ سَارَة: اليَوْمَ نَحْتَاجُ إِلَى مُسَاعِدِينَ. مَنْ يُسَاعِدُ؟",
+      "scene": "Sarah standing in the classroom with a basket, asking the children, Omar's hand shooting up high, Spidey under his other arm.",
+      "characters": [
+        "omar",
+        "sarah",
+        "spidey"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "قَالَ عُمَرُ: أَنَا! أَنَا! لَكِنْ... أَنَا صَغِيرٌ. مَاذَا أَفْعَلُ؟",
+      "scene": "Close-up: Omar with his hand up but a doubtful face, looking at his small hands.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "رَأَى عُمَرُ رُومِيُو يُحَاوِلُ لُبْسَ مِعْطَفِهِ. كَانَ الكُمُّ مَقْلُوبًا!",
+      "scene": "Romeo struggling with a coat, one sleeve inside out, frustrated, near the coat hooks.",
+      "characters": [
+        "romeo"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "سَاعَدَهُ عُمَرُ. هُوبْ! دَخَلَتِ الذِّرَاعُ! قَالَ رُومِيُو: شُكْرًا!",
+      "scene": "Omar holding Romeo's coat sleeve open while Romeo slides his arm in, both grinning.",
+      "characters": [
+        "omar",
+        "romeo"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "رَأَى عُمَرُ فِيبِي تَبْكِي. وَقَعَ كُوبُهَا وَانْسَكَبَ المَاءُ.",
+      "scene": "Phibi crying beside a spilled cup of water on the floor, Omar noticing from across the room.",
+      "characters": [
+        "omar",
+        "phibi"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "أَحْضَرَ عُمَرُ مِنْشَفَةً وَمَسَحَ المَاءَ. وَأَعْطَى فِيبِي سْبَايْدِي لِتَحْضُنَهُ.",
+      "scene": "Omar wiping the floor with a towel while Phibi hugs Spidey the dinosaur, her tears drying.",
+      "characters": [
+        "omar",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "ثُمَّ سَاعَدَ عُمَرُ سَارَة فِي جَمْعِ الأَلْعَابِ. مُكَعَّبٌ هُنَا، سَيَّارَةٌ هُنَاكَ.",
+      "scene": "Omar dropping toys into a basket Sarah is holding, toys all around, both smiling.",
+      "characters": [
+        "omar",
+        "sarah"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "قَالَتْ سَارَة: عُمَرُ مُسَاعِدٌ كَبِيرٌ! صَفَّقَ الجَمِيعُ.",
+      "scene": "Sarah clapping with Romeo and Phibi, Omar in the middle blushing proudly, holding Spidey.",
+      "characters": [
+        "omar",
+        "sarah",
+        "romeo",
+        "phibi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "شَعَرَ عُمَرُ بِالدِّفْءِ فِي قَلْبِهِ. المُسَاعَدَةُ تَجْعَلُنِي سَعِيدًا!",
+      "scene": "Close-up: Omar with a glowing happy smile, a little heart shape in the air, Spidey hugged.",
+      "characters": [
+        "omar",
+        "spidey"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "قَالَ عُمَرُ: أَنَا صَغِيرٌ، لَكِنِّي أَسْتَطِيعُ المُسَاعَدَةَ! الحَمْدُ لِلّٰهِ.",
+      "scene": "Omar standing tall with a tidy classroom behind him, thumbs up, friends waving.",
+      "characters": [
+        "omar",
+        "romeo",
+        "phibi",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ اللهُ تَعَالَى: ﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ﴾",
+    "source": "سُورَةُ المَائِدَةِ، الآيَةُ 2"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "spidey",
+      "sarah",
+      "romeo",
+      "phibi"
+    ],
+    "theme": "helping",
+    "place": "the creche",
+    "style": "watercolor",
+    "date": "2026-12-17",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}
