@@ -1,0 +1,132 @@
+{
+  "title": "قَلْعَةُ البَطَّانِيَّاتِ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "moral": "عِنْدَمَا أُرَتِّبُ، أَجِدُ كُلَّ شَيْءٍ.",
+  "cover_scene": "Omar, Rayan and Malek peeking out of a cosy blanket fort built over the sofa in the living room, Spidey in front, rain on the window behind, warm lamp light.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "يَوْمٌ مُمْطِرٌ. طَقْ طَقْ! جَاءَ رَيَان وَمَلَك لِلَّعِبِ مَعَ عُمَرَ!",
+      "scene": "Omar at the living-room window with rain outside, Mama opening the front door to Rayan and Malek holding wet umbrellas.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek",
+        "mama"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "قَالَتْ مَلَك: هَيَّا نَبْنِي قَلْعَةً مِنَ البَطَّانِيَّاتِ!",
+      "scene": "Malek holding up a big blanket with both arms, Omar and Rayan jumping with excitement in the living room.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "بَطَّانِيَّةٌ هُنَا، وِسَادَةٌ هُنَاكَ، كُرْسِيٌّ هُنَا... صَارَتِ القَلْعَةُ كَبِيرَةً!",
+      "scene": "The three kids building a big blanket fort over chairs and the sofa, Omar carrying a cushion, Spidey on top.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek",
+        "spidey"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "لَعِبُوا وَضَحِكُوا. وَالأَلْعَابُ... طَارَتْ فِي كُلِّ مَكَانٍ!",
+      "scene": "Kids laughing around the fort, toys, blocks and cushions scattered all over the living room floor.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "فَجْأَةً قَالَ عُمَرُ: أَيْنَ سْبَايْدِي؟ سْبَايْدِي ضَاعَ!",
+      "scene": "Omar worried, looking around the messy room with hands on his cheeks, Rayan and Malek searching under cushions.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "جَاءَتْ مَامَا وَقَالَتْ: فِي غُرْفَةٍ مُرَتَّبَةٍ نَجِدُ كُلَّ شَيْءٍ. مَنْ يُرَتِّبُ أَسْرَعَ؟",
+      "scene": "Mama at the doorway smiling with her hands on her hips, the three kids looking at the mess.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek",
+        "mama"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "قَالَ رَيَان: المُكَعَّبَاتُ فِي الصُّنْدُوقِ الأَزْرَقِ! قَالَتْ مَلَك: وَالكُتُبُ عَلَى الرَّفِّ!",
+      "scene": "Rayan dropping blocks into a blue box, Malek putting books back on a shelf, both quick and cheerful.",
+      "characters": [
+        "rayan",
+        "malek"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "رَتَّبَ عُمَرُ الوَسَائِدَ، وَاحِدَةً، اثْنَتَيْنِ، ثَلَاثًا... وَغَنَّى: نُرَتِّبُ، نُرَتِّبُ!",
+      "scene": "Omar stacking cushions on the sofa one by one, singing, mouth open happily.",
+      "characters": [
+        "omar"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "وَتَحْتَ آخِرِ بَطَّانِيَّةٍ... سْبَايْدِي! قَالَ عُمَرُ: وَجَدْتُكَ!",
+      "scene": "Omar lifting the last blanket and finding Spidey underneath, hugging it with joy, Rayan and Malek cheering.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek",
+        "spidey"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "صَارَتِ الغُرْفَةُ مُرَتَّبَةً وَالقَلْعَةُ صَغِيرَةً وَجَمِيلَةً. شَرِبُوا الكَاكَاوَ الدَّافِئَ مَعًا. الحَمْدُ لِلّٰهِ.",
+      "scene": "Tidy living room, a small neat blanket fort, the three kids and Spidey inside holding mugs of hot cocoa, Mama bringing a tray, rain on the window.",
+      "characters": [
+        "omar",
+        "rayan",
+        "malek",
+        "mama",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «الطُّهُورُ شَطْرُ الإِيمَانِ»",
+    "source": "رَوَاهُ مُسْلِمٌ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "rayan",
+      "malek",
+      "mama",
+      "spidey"
+    ],
+    "theme": "tidy_up",
+    "place": "home",
+    "style": "watercolor",
+    "date": "2026-12-20",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

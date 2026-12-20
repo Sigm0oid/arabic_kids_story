@@ -1,0 +1,18 @@
+{
+  "release": "book-06-cleanliness",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "f85b636257560859cf8b85df549e191d9817489274c1a1ad22df65342b568b34",
+    "page01.webp": "03217dec99500448ea9489df5a445e9a29908f5b56e33772c284e6331d1890e5",
+    "page02.webp": "7d1e169a6483c3423b637688c5a96188924a11bcb0b6e3254f98ef20316713dc",
+    "page03.webp": "0bd305bd3596eff9524d27656498f311b6e646854fbc3f1634ceb486ec93b864",
+    "page04.webp": "b9e144030a1fb0c040bc22bdcff2a0cd185508ab6986e92a87bdd157760be53f",
+    "page05.webp": "3b0f17b2322605bb7e400e85b9792573e2f084e1835ce2469f02b421bccae115",
+    "page06.webp": "d0c7335867d09215e013a542b5ef7b14ff7e591bea99d1aa3b47793dd5da06ba",
+    "page07.webp": "5adad1bd85d89ca0de91c0a3e215e308e236f7164a7af736077ddea5facac693",
+    "page08.webp": "a6b58f063b6d43fc534df967b2664be6b1ed394fdcfefcd9d4bbce5af7971df2",
+    "page09.webp": "782bcdada04cfa2a9106599e9bfd3ebe5a041a713a75843cda1a8a3a7b720c45",
+    "page10.webp": "83e0c0e8c64f07f60d8489d275d1a8f17c90554e112894cb7ae387a4d8901dc7"
+  }
+}

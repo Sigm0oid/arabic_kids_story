@@ -1,0 +1,27 @@
+{
+  "_comment": "Drawing styles. One is the default (config.json -> style); a book can override it with `new --style`. `prompt` goes verbatim into every image call, so keep it short.",
+  "watercolor": {
+    "name": "Soft watercolor storybook",
+    "prompt": "Classic children's picture book watercolor illustration, soft wet-on-wet washes, gentle pencil outlines, warm pastel palette, visible paper texture, cozy and tender mood, cute rounded characters with big sparkly eyes."
+  },
+  "flat": {
+    "name": "Bold flat cartoon (preschool TV look)",
+    "prompt": "Bold flat vector cartoon illustration for toddlers, thick clean outlines, big expressive eyes, huge friendly smiles, bright saturated candy colors, simple rounded shapes, minimal shading, playful and energetic."
+  },
+  "pixar": {
+    "name": "3D animated feature-film look (Pixar-like)",
+    "prompt": "Polished 3D animated feature-film still in the spirit of Pixar: soft subsurface skin, big round eyes with catchlights, chunky toddler proportions, glossy plush toys, warm cinematic lighting, vibrant colors, shallow depth of field."
+  },
+  "clay": {
+    "name": "Claymation / plasticine",
+    "prompt": "Charming handmade claymation-style scene, plasticine characters with soft matte surfaces and tiny fingerprints, chunky rounded shapes, felt and cardboard props, soft studio lighting, bright cheerful colors."
+  },
+  "kawaii": {
+    "name": "Kawaii chibi cuteness",
+    "prompt": "Super cute kawaii chibi illustration, oversized heads, tiny bodies, huge shiny eyes and rosy cheeks, pastel rainbow palette, little sparkles in the air, soft thick outlines, sticker-like clean shapes."
+  },
+  "lego": {
+    "name": "LEGO brick-built world",
+    "prompt": "Scene built entirely from LEGO bricks: characters as LEGO minifigures with the same hair, skin tone and clothes, glossy plastic studs, brick-built furniture, trees and props, bright primary colours, soft studio lighting, playful toy-photography look."
+  }
+}

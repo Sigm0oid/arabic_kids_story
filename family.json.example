@@ -1,4 +1,6 @@
 {
+  "_comment": "Your cast. `id` = the key. `look` is the only thing the artist sees, so put hair, skin, clothes and props there and keep it short. `photo` (optional, git-ignored) is used once, to draw the character sheet. `groups` are shortcuts for `new --with`. `only_places` / `never_places` (place ids) and `note` are rules the author and `new` respect.",
+  "default_kid": "omar",
   "characters": {
     "omar": {
       "name_en": "Omar",
@@ -6,47 +8,48 @@
       "role": "kid",
       "gender": "boy",
       "age": 3,
-      "description_en": "Curious 3-year-old boy, light-brown skin, short dark curly hair, big brown eyes, round cheeks. Wears a red t-shirt, blue shorts and white sneakers.",
+      "look": "3-year-old boy, fair skin, a big mop of dark curly hair, big brown eyes, round cheeks, red t-shirt, blue shorts, white sneakers.",
       "photo": "characters/omar.jpg"
     },
     "mama": {
       "name_en": "Mama",
       "name_ar": "مَامَا",
       "role": "mother",
-      "description_en": "Warm, smiling mum, soft lilac hijab, long beige cardigan.",
+      "look": "Warm smiling mother, soft lilac hijab, long beige cardigan, cream trousers.",
       "photo": "characters/mama.jpg"
     },
     "baba": {
       "name_en": "Baba",
       "name_ar": "بَابَا",
       "role": "father",
-      "description_en": "Tall dad, short dark hair, trimmed beard, round glasses, light-blue casual shirt.",
+      "look": "Tall father, short dark hair, trimmed beard, round glasses, light-blue casual shirt, beige trousers.",
       "photo": "characters/baba.jpg"
     },
     "spidey": {
-      "name_en": "Spidey the dinosaur",
+      "name_en": "Spidey",
       "name_ar": "سْبَايْدِي",
       "role": "favourite plush toy (a Spider-Man T-rex dinosaur)",
-      "description_en": "A soft plush T-rex dinosaur toy in a Spider-Man costume: red body covered in black spider-web lines, blue belly, blue stripe on the back and a blue tail, a small black spider on the chest, big round green eyes with white rims, two tiny white teeth, short red arms. Always under Omar's arm. It never talks or moves; it is a comfort toy.",
-      "photo": "characters/spidey.jpg"
+      "look": "SMALL soft plush T-rex dinosaur in a Spider-Man costume, about the size of Omar's forearm (one third of his height), easily carried under one arm: red body with thin black web lines, blue belly, blue back stripe and tail, small black spider on the chest, big round green eyes with white rims, two tiny white teeth. A toy: it never talks or moves on its own.",
+      "photo": "characters/spidey.jpg",
+      "note": "Always small: a hand-sized plush, never as big as a child."
     },
     "laura": {
       "name_en": "Laura",
       "name_ar": "لُورَا",
       "role": "creche teacher",
-      "description_en": "Kind young teacher, long straight light-brown hair, black rectangular glasses, purple t-shirt, warm smile."
+      "look": "Kind young teacher, long straight light-brown hair, black rectangular glasses, purple t-shirt, dark trousers."
     },
     "sarah": {
       "name_en": "Sarah",
       "name_ar": "سَارَة",
       "role": "creche teacher",
-      "description_en": "Cheerful teacher, shoulder-length wavy blonde hair, bright smile, black sweater."
+      "look": "Cheerful teacher, shoulder-length wavy blonde hair, bright smile, black sweater, jeans."
     },
     "johanna": {
       "name_en": "Johanna",
       "name_ar": "يُوهَانَا",
       "role": "creche teacher",
-      "description_en": "Gentle teacher, long wavy red hair, grey top, soft smile."
+      "look": "Gentle teacher, long wavy red hair, grey top, dark trousers."
     },
     "romeo": {
       "name_en": "Romeo",
@@ -54,7 +57,7 @@
       "role": "friend at the creche",
       "gender": "boy",
       "age": 3,
-      "description_en": "3-year-old boy, fair skin, short straight brown hair, freckles, green t-shirt, grey trousers."
+      "look": "3-year-old boy, fair skin, short straight brown hair, freckles, green t-shirt, grey trousers."
     },
     "phibi": {
       "name_en": "Phibi",
@@ -62,7 +65,69 @@
       "role": "friend at the creche",
       "gender": "girl",
       "age": 3,
-      "description_en": "3-year-old girl, dark skin, two curly puff pigtails with yellow bows, yellow dress with white dots, pink shoes."
+      "look": "3-year-old Irish girl, fair skin with freckles across her nose, bright ginger curly hair in two little bunches with green ribbons, blue-green eyes, green dress with a small white collar, white tights, brown mary-jane shoes."
+    },
+    "hamdi": {
+      "name_en": "Uncle Hamdi",
+      "name_ar": "عَمُّو حَمْدِي",
+      "role": "Omar's uncle",
+      "look": "Young man in his thirties, light-brown skin, very short black hair, short dark beard, black rectangular glasses, white t-shirt, dark jeans, silver watch. Warm and playful, loves to feed Omar.",
+      "photo": "characters/hamdi.jpg",
+      "note": "Visits the family at home and takes Omar out; never at the creche."
+    },
+    "rayan": {
+      "name_en": "Rayan",
+      "name_ar": "رَيَان",
+      "role": "older friend (Hamdi's neighbour)",
+      "gender": "boy",
+      "age": 9,
+      "look": "9-year-old boy, tan skin, short straight black hair, bright eyes, orange t-shirt with a black print, blue jeans, sneakers. Energetic big-brother type.",
+      "photo": "characters/friends.jpg",
+      "never_places": [
+        "creche"
+      ],
+      "note": "Not at the creche. Visits Omar at home and goes with him to the park, playgrounds and play areas."
+    },
+    "malek": {
+      "name_en": "Malek",
+      "name_ar": "مَلَك",
+      "role": "older friend (Rayan's sister)",
+      "gender": "girl",
+      "age": 8,
+      "look": "8-year-old girl, light-brown skin, long dark hair tied back, round pink-framed glasses, black t-shirt with a yellow lemon print, dark leggings. Gentle, likes to explain things.",
+      "photo": "characters/friends.jpg",
+      "never_places": [
+        "creche"
+      ],
+      "note": "Not at the creche. Visits Omar at home and goes with him to the park, playgrounds and play areas."
     }
+  },
+  "groups": {
+    "family": [
+      "mama",
+      "baba",
+      "spidey"
+    ],
+    "creche": [
+      "spidey",
+      "laura",
+      "romeo",
+      "phibi"
+    ],
+    "teachers": [
+      "laura",
+      "sarah",
+      "johanna"
+    ],
+    "friends": [
+      "romeo",
+      "phibi"
+    ],
+    "cousins": [
+      "hamdi",
+      "rayan",
+      "malek",
+      "spidey"
+    ]
   }
 }

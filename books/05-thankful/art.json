@@ -1,0 +1,18 @@
+{
+  "release": "book-05-thankful",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "e05152179b93501f504db75505831d6c1414c19003919f89710fe8e015dc4f4e",
+    "page01.webp": "3ee73b4f0c10ae3a10dc14e9008a3b7a1c850de716dabfd0be0bafaec10eb800",
+    "page02.webp": "3cdd2ecdef651200121b499b90aa1562066feba61c805ca5bcd96017d3e6e4c1",
+    "page03.webp": "4b7e1a8b3d5f8d4d39b004b8613da531d94b53e1efc8eb103532a4167d3ae0ef",
+    "page04.webp": "09f5cfe60db6e65283fe090c3af0213c97f01b478939349e396438360ace2a1e",
+    "page05.webp": "5a404b96c9469630998ae043380fa7c26e334da58ccdb39faf4962f59253d497",
+    "page06.webp": "6ca3294f691f983f2d9cec0122ed158c7b9df6223a1ece8a3ab6775c32608fc3",
+    "page07.webp": "a5953d68040554576bfb09edd3c089ea378808ec9530b8619d12b0676bbe9299",
+    "page08.webp": "116332c3d3abf22da21426f9ae93f4921a87ef11e20b6753ddc06635361ca971",
+    "page09.webp": "c2137ace6dbd667ffb81044df72006d6aaf63f0aed336fe158a197c0940a3284",
+    "page10.webp": "45b6085d8ef49090c3e6a0115cf25cdaf3954b1afc294d8377cacf5482a7f343"
+  }
+}

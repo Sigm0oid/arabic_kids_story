@@ -1,0 +1,18 @@
+{
+  "release": "book-13-blanket-fort",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "e7548774373e01b68b22c6e06a1225a0c291973c06a1f7276ac771a124bb1f17",
+    "page01.webp": "d2204a6432647331770558a890e7adbee5289c339fef471ba602af25f0430677",
+    "page02.webp": "473476cb7d958d2f0c717589a65fe7e821d747223b72131c1750910250dca9f0",
+    "page03.webp": "f520128b299cc5ac6d7a316cd2d89ae05d2f84b00d6b58a5cc119f6e567f5192",
+    "page04.webp": "1a4386f5091ba8d1c6a7b1ed19fe924ac002518c2c156acaf050696caa72a24e",
+    "page05.webp": "f1d2e56102084c005d8dbd6a1f22a4b5398572ed081a8b37e36ac0cb1703093b",
+    "page06.webp": "77c30be36d281e5d1bc398a09d3f491b46a90768676fa971997ef1b470e0e02d",
+    "page07.webp": "9f60b9cb35f5ddcc25a9ee48152c94120a0812afcf3e1f8a4731e5b2f8d269ed",
+    "page08.webp": "6c606bca91184ef6790c65f9c9d756045647dda854e4564e0bf707ba82d72345",
+    "page09.webp": "cb527468f43cb011c5777c02023de2db4d19c8fdb4e48ac25992bca5a5379d39",
+    "page10.webp": "aeaa971f9c36303827477410ac82985ff7b514f30f04e0159ecef611864924af"
+  }
+}

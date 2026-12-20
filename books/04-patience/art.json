@@ -1,0 +1,18 @@
+{
+  "release": "book-04-patience",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "4451fd6fa2c88db0902a159992a8e389a7636da2c8d7eaaf982c473d57c0343b",
+    "page01.webp": "87c20960f9747e775f8702d1ab50fd99c86facccf4269415b8abbd5d264e2a22",
+    "page02.webp": "fd33aec803c6008c07a12215c2e7e8e84f45e21f4e2743c7579e9a9e3c6c2d5c",
+    "page03.webp": "f26041c47b1fea4dd4a93bf6cb1a8d6fa3a001c73978d087086778bdbf367e04",
+    "page04.webp": "ae56ca2ac739262c7d0d3f8be3ee80fec5199e9ad48a723a91907985179926fb",
+    "page05.webp": "4ba2b0457c600d1a123dbd3214f44fa88768bf17496ee9e48d95dab106d22599",
+    "page06.webp": "d18cd9cd2f378231d2241849f772f4c52ebcf931d7337dfce02f9eaeb5eb9884",
+    "page07.webp": "e690f9866f8bd18e9273fa44ce60f7258ebcb583bff3fd788894c5a84d7b6ba1",
+    "page08.webp": "6c7184f30538614b2c1f2df94e8a3d553cc4912f9a6d1037524fa07869b8b0e8",
+    "page09.webp": "080eba09519d327573fcc01c101d5acc476453c273d77abeb959bd9f9c5b7d4e",
+    "page10.webp": "8a186c9fa853886af6fbe403a4e9fa5566b4c65a29d7b9024a0176124ab22b67"
+  }
+}

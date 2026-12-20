@@ -1,0 +1,48 @@
+{
+  "_comment": "Places a story can happen in. `look` is reused in every illustration brief so the same place looks the same across books. Add your own freely; `new --place` also accepts free text.",
+  "creche": {
+    "name_ar": "الرَّوْضَة",
+    "name_en": "the creche",
+    "look": "Bright, cosy creche: cream walls with children's drawings, a round rainbow rug, low wooden tables, baskets of blocks, a reading corner with cushions, big windows; a small garden outside with a red slide and green grass."
+  },
+  "home": {
+    "name_ar": "البَيْت",
+    "name_en": "home",
+    "look": "Warm family flat: a soft grey sofa with a mustard blanket, a wooden toy shelf, a round rug, a kitchen with a small table and a bowl of fruit, a child's bedroom with a blue bed and star curtains."
+  },
+  "park": {
+    "name_ar": "الحَدِيقَة",
+    "name_en": "the park",
+    "look": "Green city park: big oak trees, a duck pond, a playground with swings and a yellow slide, a gravel path, a bench, pigeons."
+  },
+  "grandma": {
+    "name_ar": "بَيْتُ جَدَّتِي",
+    "name_en": "grandma's house",
+    "look": "Grandma's old house: patterned carpets, cushions on the floor, a brass tea tray, a sunny courtyard with a lemon tree and pots of jasmine."
+  },
+  "mosque": {
+    "name_ar": "المَسْجِد",
+    "name_en": "the mosque",
+    "look": "Small friendly neighbourhood mosque: soft red carpet with rows, white walls, a wooden shoe shelf by the door, a courtyard with a fountain, warm lanterns."
+  },
+  "doctor": {
+    "name_ar": "عِيَادَةُ الطَّبِيبَةِ",
+    "name_en": "the doctor's clinic",
+    "look": "Friendly children's clinic: pastel walls with animal stickers, a tall white scale, a bed with crinkly paper, a jar of colourful plasters, a fish tank in the waiting room."
+  },
+  "supermarket": {
+    "name_ar": "السُّوبَرْمَارْكِت",
+    "name_en": "the supermarket",
+    "look": "Bright supermarket: tall shelves, a fruit and vegetable corner with wooden crates, a red shopping trolley with a child seat, a friendly cashier."
+  },
+  "beach": {
+    "name_ar": "الشَّاطِئ",
+    "name_en": "the beach",
+    "look": "Sunny sandy beach: gentle turquoise waves, a striped umbrella, a red bucket and spade, seashells, a few seagulls."
+  },
+  "playground": {
+    "name_ar": "مَدِينَةُ الأَلْعَابِ",
+    "name_en": "the indoor play area",
+    "look": "Big indoor play area: a colourful ball pit, a soft foam climbing frame with tube slides, bouncy castle, padded floor in bright colours, small tables for juice at the side."
+  }
+}

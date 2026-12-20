@@ -1,0 +1,18 @@
+{
+  "release": "book-03-friendship",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "2970f898e8e9b570ee01869bc9df87dea11cc0e82a63262aa1f1926807ca3efc",
+    "page01.webp": "10966e6b55e0911b48c12e2429e9ebba931ba647e724c28aeaf68ff923b7f269",
+    "page02.webp": "f9aa3410079194fcd0a36220dd7131760c1c5850022f2c779f3239b9248f76a5",
+    "page03.webp": "1c5bc9cd4017d2b366afc52a36c4e07c8e708741c921feb230400fa3a504f8a0",
+    "page04.webp": "b9997c8edd12e9d492767dd61f5a7225273cebc89d1264acd96108a883ece708",
+    "page05.webp": "a39863fe5f8229a7a8c899938d2cd2b2783e49b92ae4fe7db8c184dc310c2058",
+    "page06.webp": "16c6223449c6130fd5b425013f24c3b948c9a5db9cde792aadf7294f63082788",
+    "page07.webp": "e4c6b8a00d186aab96eb1b5a4a953f9f56147635badd9179f0fab3b55bdbade6",
+    "page08.webp": "684971c209ab6b49c3477b5e2c4eab6c74ee0df70dc4c94b4cb7c4b807f00bd3",
+    "page09.webp": "2b37daa23324940c36b80139a5ec4de065a9323f1618e9800bf9cf23f9d00667",
+    "page10.webp": "432352bbbbbbb3b247ae85e34c36e82112779216246ac43135e0f843e228ac79"
+  }
+}

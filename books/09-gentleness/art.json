@@ -1,0 +1,18 @@
+{
+  "release": "book-09-gentleness",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "b2d71cb947e8d3ff9995f0b88412f43d30014663733699c5bb350a283e4cd8bd",
+    "page01.webp": "f175a9490a08720cfb94b53f5ea79a63c82cc47eb39b4f8f88379a2a20948065",
+    "page02.webp": "20e6d93e60149db09351d55ea303c3f2324e1e28183019445dfc8f913989dcac",
+    "page03.webp": "c0612cd28886e11ea3e10d4f4d2d423ce88d25be9fe82faaadd722a18c643e68",
+    "page04.webp": "acb9081ece600aee1de0d2d0aa93d6c0dbbb22b6037bf1a055d7bc02a54e65c1",
+    "page05.webp": "e38629a1a227b44a5799a9126f0adc980acbfed6efc3fd1f3693d08ef11af295",
+    "page06.webp": "f353c4077f9bac415e6bf20e79fdff3d012beb63137de2b5008bbc166f9be4b2",
+    "page07.webp": "3904dd3539ffda27e5c92e542bb8bfa2aabc7499d4c66bc239d69d817ffc4fb8",
+    "page08.webp": "126af70517be29ce94db8790e6f22a51f6023b1c16c29ebcdba9b82cfbc47f66",
+    "page09.webp": "f8474e346efea226bd554753f62565d74fab9b27af8ea01cd30b1da79d5cba2d",
+    "page10.webp": "caf078d4e4d7f3a990f6b71a5b22859b5b34db40bac1c2616dfeef95b434d4bf"
+  }
+}
