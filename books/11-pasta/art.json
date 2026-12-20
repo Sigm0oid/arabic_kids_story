@@ -1,0 +1,18 @@
+{
+  "release": "book-11-pasta",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "3646d12ac89af87a5cd628c66cafc67bd89a20c38340ecb9af1ee6329dd442c1",
+    "page01.webp": "d05762cfc93170e3930c66729ac7559a9c5afcfbc8b315bacf7bc5745dc4f58e",
+    "page02.webp": "3c1d5d499a4a468742934f3ae307b4a471a2b833593f8744214aad67a3ef1f63",
+    "page03.webp": "6c39fdb00866a460c718fb5a3d198a6e0e9c4e6641e71d696fbf1c4e8783a3b6",
+    "page04.webp": "55603029e64d82c412e5e172e95ef85e6799b7b13fd7c2e2f9adb9ca8add9a0c",
+    "page05.webp": "b76b4c50b763f9502faa7bb034e9e09a6aeef79dbc5c94dee8d022916f24833c",
+    "page06.webp": "a29dcd945a21e83666a2da3f8ce62222fee5e2b936524c4e0d9fa3d1c8851215",
+    "page07.webp": "1cfb1b70b6dfab46eb526b05e8b7d847e7392ddff680d74515e3780b0dfb609c",
+    "page08.webp": "22fe8c64fcbdaac08c94dc0c22b07edf91f0f7079943200c30aeb314444ccf76",
+    "page09.webp": "3a0086ae9678350094220dd6906ce4214f8c2e15e4281bb9f6202a1baeb520fb",
+    "page10.webp": "272dd1d6db0ca977314ec2c5abc6cc5fdefc38da91fcb59932b165742a128a1f"
+  }
+}

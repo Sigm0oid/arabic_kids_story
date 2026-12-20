@@ -45,7 +45,8 @@
       "scene": "Close-up: Omar looking over at Phibi with a thoughtful face, holding Spidey close, blocks around him forgotten.",
       "characters": [
         "omar",
-        "spidey"
+        "spidey",
+        "phibi"
       ]
     },
     {
@@ -54,7 +55,8 @@
       "scene": "Sarah kneeling beside Omar, smiling warmly, gesturing softly towards Phibi, Omar listening.",
       "characters": [
         "omar",
-        "sarah"
+        "sarah",
+        "phibi"
       ]
     },
     {
@@ -109,7 +111,7 @@
       "phibi"
     ],
     "theme": "sharing",
-    "place": "the creche",
+    "place": "creche",
     "style": "watercolor",
     "date": "2026-12-17",
     "models": [

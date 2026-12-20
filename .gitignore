@@ -7,6 +7,19 @@ characters/*.jpg
 characters/*.png
 !characters/cast_sheet_*.jpg
 
+# Art and everything rendered from it live in GitHub Releases (see `story.py push/pull`).
+# Only story.json + art.json per book are versioned.
+books/*/pages/
+books/*/book.html
+books/*/book.pdf
+books/*/contact.jpg
+books/*/video/
+books/index.html
+dist/
+
+# Private catalog additions
+data/*.local.json
+
 # Local junk
 __pycache__/
 .venv/

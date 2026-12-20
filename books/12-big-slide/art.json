@@ -1,0 +1,18 @@
+{
+  "release": "book-12-big-slide",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "73dc0c16c473707ead2985a63fa3bb3af87d276b09176429161c2c74ad4a81c4",
+    "page01.webp": "9f0d353963cf97d0d0b2d57a8daa53b58aad998dc17d6bd6b783df132e20c933",
+    "page02.webp": "c12d3332990b92c013e02b71275ceffa9859635d75b3d81424e571fe1aac3da7",
+    "page03.webp": "8310847ecd7f54085d8ad8be911c1a135d06d654cae504c28d48e8c2d8bb222d",
+    "page04.webp": "e16b267c81358dd5c20f7e400e853849d2cf6741fff7c7683da71510078c2570",
+    "page05.webp": "2b149de8b42d55b84741c61d3400d76562d3430fa0babe88e8ad70389232696d",
+    "page06.webp": "611caefab4dcb64349026850a9f225b69923ee0f84501b849219ebc0f746d412",
+    "page07.webp": "5189e768de104bece559a556a0ef86f6e9a02aa861511149960878297a6230f5",
+    "page08.webp": "e878cfd77876c92122fb18283bfef5b967abbee0ab296a991a176eb707bda2d5",
+    "page09.webp": "5fa713e4d0d31d8361a91d95a9d5c915fa855cb3d24791972d9c6466eb793425",
+    "page10.webp": "dc75bd12f95a1c0c5767cb59fff746d04c5ea1ab26bda23d3a66913e29777c07"
+  }
+}

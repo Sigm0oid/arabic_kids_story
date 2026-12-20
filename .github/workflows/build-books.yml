@@ -1,0 +1,59 @@
+name: build-books
+
+# On every push: pull each book's art from its GitHub release, rebuild book.html + book.pdf,
+# upload the PDFs back to the release, and publish books/ as the GitHub Pages site.
+# Enable Pages once: repo Settings -> Pages -> Source: GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CHROME_BIN: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: browser-actions/setup-chrome@v1
+        with: { install-chromedriver: false }
+      - run: pip install pillow
+      - name: Config without secrets
+        run: cp config.json.example config.json && cp family.json.example family.json
+      - name: Pull art + render
+        run: |
+          for b in books/*/; do
+            [ -f "$b/art.json" ] || continue
+            python3 story.py pull "$b" --render || echo "skip $b (no release yet)"
+          done
+      - name: Upload PDFs to the releases
+        run: |
+          for b in books/*/; do
+            [ -f "$b/book.pdf" ] || continue
+            tag=$(python3 -c "import json,sys;print(json.load(open('$b/art.json'))['release'])")
+            gh release upload "$tag" "$b/book.pdf" --clobber || true
+          done
+      - name: Site
+        run: |
+          mkdir -p _site && cp -r books assets _site/
+          find _site -name '*.pdf' -delete
+          cp _site/books/index.html _site/index.html
+          sed -i "s#href='#href='books/#g; s#src='#src='books/#g" _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deployment.outputs.page_url }}" }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

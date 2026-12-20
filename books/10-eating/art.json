@@ -1,0 +1,18 @@
+{
+  "release": "book-10-eating",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "8d8fb636a08888965ace63ff7edf93566668ddd626fd9b9808fd0417a4389071",
+    "page01.webp": "9ad7095016b024aa2f50883a7b41594ca26bd4a547eade550da7a4f68b19dd36",
+    "page02.webp": "56af9b4e4933c9471abeefc5181177f6b9987a12ea94284a95006e1a39d9a8e2",
+    "page03.webp": "2a443070f339daae24f115a7d7b52c98ad25342632485016504f67af90f757ca",
+    "page04.webp": "04b64cbf542e7d9d14570b5c18711b438cbeb102606ecdc99d277c760bd0f877",
+    "page05.webp": "d06cb4307ff55124b26253988d02110dbf3940c42bbcc11d3cccd9fac054c2cf",
+    "page06.webp": "69ad234627a5d02f6b71940417e7ba247662b242dc41260235486eb17a48edc0",
+    "page07.webp": "e13eb357e81991a102809d6958d840dfad1e6e44ec980cc8d582c12d87f7411f",
+    "page08.webp": "e72f29a697ea6570bfa68188f239c341cd1a3a9bd8cc8c7b6edd5d3c088aba49",
+    "page09.webp": "0952ade32bb43bb52037a3d7b581570fde7a323f8981097f866bfadb8bd000e6",
+    "page10.webp": "cafd3eed5074226002cb8a672ea190f373659ef4fb085128a86d85606da7d2d9"
+  }
+}

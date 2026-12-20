@@ -1,0 +1,18 @@
+{
+  "release": "book-01-honesty",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "eec68501fffd85d05910081dcfef7b46ce49cfee03264d40b88299f6f1b285b2",
+    "page01.webp": "26ec796fb6ba66f50f586058ad9bf30da9752a3cc25c76df421e710b98cf6f98",
+    "page02.webp": "3e3a44765ba8f622aad0b98b4998b1ec20b44d07a16a6b512e404d296b40615c",
+    "page03.webp": "0243e86fba73241852526655d57225085e8d35e69f7a1a213a09dcfaa0226ced",
+    "page04.webp": "48a6bf470d1f31f09afa776aeb8350dfcf84a56bca8b012628137c0284be2bd7",
+    "page05.webp": "e58493e3c6b4a848fe2190479a7e95f6272ceebb69fd6810ac9df1807baf5d14",
+    "page06.webp": "828f723fe6256799d5547664ef8bd7625d31e3550467a3e8ff3fa16a45ad099a",
+    "page07.webp": "c5d12b5acf1920cf6359918027b88fd6636b48e0de537818f99b2fdd279b1298",
+    "page08.webp": "52f089cded743ea53c0e89fe5e760cbda51f08670c9889d55dad79f0333baf74",
+    "page09.webp": "2c80d6f66161b39cad2730394ba0a6c4dea581b9ba0a6923443e1f3de81fd357",
+    "page10.webp": "95254261a40ac8a17bd8e88cf145132c0af385434d064097eca7b6a2774fa843"
+  }
+}

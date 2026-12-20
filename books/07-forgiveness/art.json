@@ -1,0 +1,18 @@
+{
+  "release": "book-07-forgiveness",
+  "asset": "art.zip",
+  "repo": "Sigm0oid/arabic_kids_story",
+  "files": {
+    "cover.webp": "4d77e41144a4d8b440e5739bbb095d11a6f530d7c657f7edee000a4f0564050c",
+    "page01.webp": "4f12562f789094f4e11a3477f3384ed2dadba336a0fbf0c788e6c370dbe97f0d",
+    "page02.webp": "d88b394090b66c83607046b100a31096987d17af5d88ff34ef019432832e6785",
+    "page03.webp": "2323f2c247f685416c9b2824aad99989ef8aa90539ce4b8c9458f3720055eab2",
+    "page04.webp": "ad94b8d8264c36a3f6dd73dd9727bc394c637c853b166342ab9826c62e56eebf",
+    "page05.webp": "63a194c1fb68abd9d95ec2b5c5baf607a254c65d205a5af726c239bab963985f",
+    "page06.webp": "2b21504f96842d7677df3e93d3149367f8ec8e3d86e870d0c459e7102efff1b0",
+    "page07.webp": "e5d805049e9094d254f43d1b80f08f1bb9026a60259dec2231903a842a56b30a",
+    "page08.webp": "1c2714dc31ab4ad128734b4845393699341e981523d76b641ac2fd3873ffd465",
+    "page09.webp": "8eb20598caf606309b17d4083595be199a18a9a0bc67f0316832a4355699e279",
+    "page10.webp": "196bc084bda6924d6cedffb7fde98067b849ed2d2eac87799eea0ff550bf9347"
+  }
+}

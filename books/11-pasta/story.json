@@ -1,0 +1,127 @@
+{
+  "title": "عَمُّو حَمْدِي وَالمَعْكَرُونَةُ",
+  "dedication": "إِلَى عُمَرَ الحَبِيبِ، مِنْ مَامَا وَبَابَا.",
+  "moral": "بِسْمِ اللهِ، وَبِاليُمْنَى، وَبِهُدُوءٍ... هَكَذَا نَأْكُلُ.",
+  "cover_scene": "Omar sitting on Uncle Hamdi's lap at the dining table at home, Hamdi holding up a fork of twirled spaghetti with red sauce, Omar's mouth open happily, a big plate of pasta, Spidey on the next chair.",
+  "pages": [
+    {
+      "n": 1,
+      "text": "طَقْ طَقْ! مَنْ عَلَى البَابِ؟ إِنَّهُ عَمُّو حَمْدِي!",
+      "scene": "Omar running to the front door at home, Uncle Hamdi at the open door with open arms, Spidey under Omar's arm, Mama behind smiling.",
+      "characters": [
+        "omar",
+        "hamdi",
+        "mama",
+        "spidey"
+      ]
+    },
+    {
+      "n": 2,
+      "text": "حَمَلَهُ عَمُّو حَمْدِي عَالِيًا وَقَالَ: اشْتَقْتُ إِلَيْكَ يَا عُمَرُ!",
+      "scene": "Hamdi lifting Omar high in the living room, both laughing, Spidey on the sofa.",
+      "characters": [
+        "omar",
+        "hamdi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 3,
+      "text": "مِنَ المَطْبَخِ رَائِحَةٌ لَذِيذَةٌ. قَالَتْ مَامَا: اليَوْمَ مَعْكَرُونَةٌ بِالصَّلْصَةِ!",
+      "scene": "Mama at the kitchen stove stirring a big pot of spaghetti with red sauce, Omar and Hamdi peeking in from the doorway sniffing happily.",
+      "characters": [
+        "omar",
+        "mama",
+        "hamdi"
+      ]
+    },
+    {
+      "n": 4,
+      "text": "جَلَسَ عُمَرُ وَمَدَّ يَدَيْهِ إِلَى الطَّبَقِ. سَاخِنٌ! سَاخِنٌ!",
+      "scene": "Omar at the dining table reaching for a steaming plate of pasta with both hands and pulling back surprised, Hamdi beside him.",
+      "characters": [
+        "omar",
+        "hamdi"
+      ]
+    },
+    {
+      "n": 5,
+      "text": "قَالَ عَمُّو حَمْدِي: مَهْلًا يَا بَطَلُ. أَوَّلًا نَقُولُ: بِسْمِ اللهِ.",
+      "scene": "Hamdi sitting next to Omar at the table, one finger raised gently, Omar listening with hands together, Spidey on the chair.",
+      "characters": [
+        "omar",
+        "hamdi",
+        "spidey"
+      ]
+    },
+    {
+      "n": 6,
+      "text": "ثُمَّ أَمْسَكَ الشَّوْكَةَ وَلَفَّ المَعْكَرُونَةَ: لَفّ، لَفّ، لَفّ!",
+      "scene": "Close-up: Hamdi's hand twirling spaghetti around a fork over the plate, Omar watching wide-eyed next to him.",
+      "characters": [
+        "omar",
+        "hamdi"
+      ]
+    },
+    {
+      "n": 7,
+      "text": "حَاوَلَ عُمَرُ... وَقَعَتِ المَعْكَرُونَةُ! حَاوَلَ مَرَّةً أُخْرَى... نَجَحَ!",
+      "scene": "Omar holding up a fork with twirled spaghetti triumphantly, red sauce on his cheek, Hamdi clapping.",
+      "characters": [
+        "omar",
+        "hamdi"
+      ]
+    },
+    {
+      "n": 8,
+      "text": "أَكَلَ عُمَرُ بِيَدِهِ اليُمْنَى، لُقْمَةً لُقْمَةً، بِهُدُوءٍ.",
+      "scene": "Omar eating neatly with a fork in his right hand, Spidey on the chair next to him, Mama watching happily from the kitchen door.",
+      "characters": [
+        "omar",
+        "mama",
+        "spidey"
+      ]
+    },
+    {
+      "n": 9,
+      "text": "صَارَ الطَّبَقُ فَارِغًا! قَالَ عُمَرُ: الحَمْدُ لِلّٰهِ، شُكْرًا يَا مَامَا!",
+      "scene": "Omar showing his empty plate with a big smile, Mama kissing the top of his head, Hamdi giving a thumbs up.",
+      "characters": [
+        "omar",
+        "mama",
+        "hamdi"
+      ]
+    },
+    {
+      "n": 10,
+      "text": "ضَحِكَ عَمُّو حَمْدِي: وَجْهُكَ أَحْمَرُ مِثْلَ الصَّلْصَةِ! وَضَحِكَ الجَمِيعُ.",
+      "scene": "Hamdi wiping red sauce off Omar's cheek with a napkin, everyone laughing at the cosy dining table, Spidey on a chair.",
+      "characters": [
+        "omar",
+        "hamdi",
+        "mama",
+        "spidey"
+      ]
+    }
+  ],
+  "closing": {
+    "text": "قَالَ رَسُولُ اللهِ ﷺ: «يَا غُلَامُ، سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ»",
+    "source": "مُتَّفَقٌ عَلَيْهِ"
+  },
+  "meta": {
+    "kid": "omar",
+    "with": [
+      "hamdi",
+      "mama",
+      "spidey"
+    ],
+    "theme": "eating",
+    "place": "home",
+    "style": "watercolor",
+    "date": "2026-12-20",
+    "models": [
+      "hand-written",
+      "image-generator (Nano Banana)"
+    ]
+  }
+}

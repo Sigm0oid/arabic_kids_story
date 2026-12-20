@@ -1,4 +1,2 @@
 google-genai>=1.0
 pillow>=10
-weasyprint>=60 ; platform_system != "Darwin"
-pypdf>=4
